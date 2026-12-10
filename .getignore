@@ -1,0 +1,20 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Node & Vite build artifacts
+frontend/node_modules/
+frontend/dist/
+
+# Temporary setup scripts & local env files
+setup_project.sh
+.env
+.env.local
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp

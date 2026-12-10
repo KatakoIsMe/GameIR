@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+node_modules/
+dist/
+setup_project.sh
+.env
+.env.local
+.DS_Store
+*.swp
